@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Winter Shop - Les essentiels de l’hiver</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(160deg, #1e1e2f, #2a2a40);
+      color: #fff;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #ffb347, #ffcc33);
+      color: #222;
+      border-bottom: 4px solid #fff;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+      padding: 50px;
+      max-width: 1300px;
+      margin: auto;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(255, 200, 100, 0.4);
+    }
+
+    .card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 25px;
+      text-align: center;
+    }
+
+    .card h2 {
+      color: #ffcc33;
+      font-size: 1.5em;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #ddd;
+      font-size: 1em;
+      margin-bottom: 20px;
+      line-height: 1.5em;
+    }
+
+    .paypal-btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: #0070ba;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .paypal-btn:hover {
+      background-color: #005a94;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #111;
+      color: #aaa;
+      font-size: 0.9em;
+      border-top: 1px solid #333;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>❄️ Winter Shop ❄️</h1>
+    <p>Des produits utiles, stylés et parfaits pour l’hiver !</p>
+  </header>
+
+  <section class="container">
+
+    <!-- Produit 1 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1603791452906-b1e7f1c47a29?auto=format&fit=crop&w=800&q=60" alt="Chauffe-mains USB">
+      <div class="card-content">
+        <h2>Chauffe-mains USB Portable 🔥</h2>
+        <p>Gardez vos mains bien au chaud où que vous soyez grâce à ce petit appareil rechargeable, léger et puissant.</p>
+        <a href="https://www.paypal.com/pay?business=u7260938426@gmail.com&amount=19.99&currency_code=EUR" class="paypal-btn">Acheter avec PayPal</a>
+      </div>
+    </div>
+
+    <!-- Produit 2 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600181953941-3ebba3c129e4?auto=format&fit=crop&w=800&q=60" alt="Tasse auto-chauffante">
+      <div class="card-content">
+        <h2>Tasse Auto-Chauffante ☕</h2>
+        <p>Profitez d’un café ou d’un chocolat chaud toujours à la bonne température, même quand il gèle dehors.</p>
+        <a href="https://www.paypal.com/pay?business=u7260938426@gmail.com&amount=24.99&currency_code=EUR" class="paypal-btn">Acheter avec PayPal</a>
+      </div>
+    </div>
+
+    <!-- Produit 3 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1598970434795-0c54fe7c0642?auto=format&fit=crop&w=800&q=60" alt="Bonnet Bluetooth">
+      <div class="card-content">
+        <h2>Bonnet Bluetooth 🎧</h2>
+        <p>Écoutez votre musique préférée tout en gardant votre tête bien au chaud. Confort et style garantis.</p>
+        <a href="https://www.paypal.com/pay?business=u7260938426@gmail.com&amount=29.99&currency_code=EUR" class="paypal-btn">Acheter avec PayPal</a>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2025 Winter Shop | Créé avec ❤️ par Léo</p>
+  </footer>
+
+</body>
+</html>
